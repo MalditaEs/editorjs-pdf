@@ -37,6 +37,20 @@ The plugin can be configured with the following options:
 | --------------- | -------- | ------------------------------------------------------ |
 | `uploadEndpoint` | `string` | The URL endpoint for uploading the PDF file to a server |
 
+## Upload plugin answer format
+
+The server part should return a JSON object :
+
+```json
+{
+    "time": 1759866772816,
+    "file": {
+        "url": "https://domain.tld/your_pdf_file_uploaded"
+    },
+    "version": "2.26.5"
+}
+```
+
 ## License
 
 This plugin is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
